@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRAND HORIZON | Luxury Hotel & Spa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">GRAND HORIZON</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#features">Services</a></li>
+            <li><a href="booking.html" class="nav-btn">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Luxury Escape Awaits</h1>
+            <p>Experience world-class service and elegant accommodations.</p>
+            <a href="#rooms" class="main-btn">View Our Rooms</a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="feature-item">
+            <span>🏊‍♂️</span>
+            <h3>Infinity Pool</h3>
+        </div>
+        <div class="feature-item">
+            <span>💆‍♀️</span>
+            <h3>Luxury Spa</h3>
+        </div>
+        <div class="feature-item">
+            <span>🍴</span>
+            <h3>Fine Dining</h3>
+        </div>
+        <div class="feature-item">
+            <span>🏋️‍♂️</span>
+            <h3>Fitness Center</h3>
+        </div>
+    </section>
+
+    <!-- Special Hidden Service -->
+    <section class="special-offer">
+        <div class="special-title">
+            <h2>Hidden Luxury Experience</h2>
+            <p>خدمة جديدة بتصميم مختلف ومحتوى مخفي يظهر بإحساس أنيق.</p>
+        </div>
+        <div class="special-cards">
+            <div class="special-card special-card-hidden">
+                <h3>Private Lounge</h3>
+                <p>مساحة خاصة للاسترخاء مع جو هادئ وخدمة فاخرة.</p>
+            </div>
+            <div class="special-card">
+                <h3>Sunset Dining</h3>
+                <p>عشاء راقي بإطلالة غروب ساحرة وخدمة مميزة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms-section">
+        <h2 class="title">Luxury Accommodations</h2>
+        <div class="rooms-grid">
+            
+            <!-- Room 1 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=800');"></div>
+                <div class="room-detail">
+                    <h3>Standard Paradise</h3>
+                    <p>Garden View • King Bed</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-1">120</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(1, -1, 120)">-</button>
+                            <span id="rooms-1">1</span>
+                            <button onclick="updateTotal(1, 1, 120)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-1">120</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Room 2 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800');"></div>
+                <div class="room-detail">
+                    <h3>Ocean Deluxe</h3>
+                    <p>Sea View • Private Balcony</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-2">250</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(2, -1, 250)">-</button>
+                            <span id="rooms-2">1</span>
+                            <button onclick="updateTotal(2, 1, 250)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-2">250</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Room 3 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800');"></div>
+                <div class="room-detail">
+                    <h3>Executive Suite</h3>
+                    <p>City View • Office Space</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-3">350</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(3, -1, 350)">-</button>
+                            <span id="rooms-3">1</span>
+                            <button onclick="updateTotal(3, 1, 350)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-3">350</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Room 4 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=800');"></div>
+                <div class="room-detail">
+                    <h3>Family Villa</h3>
+                    <p>Private Kitchen • 3 Bedrooms</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-4">500</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(4, -1, 500)">-</button>
+                            <span id="rooms-4">1</span>
+                            <button onclick="updateTotal(4, 1, 500)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-4">500</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Room 5 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('./download.jpg');"></div>
+                <div class="room-detail">
+                    <h3>The Royal Suite</h3>
+                    <p>Private Pool • 24/7 Service</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-5">850</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(5, -1, 850)">-</button>
+                            <span id="rooms-5">1</span>
+                            <button onclick="updateTotal(5, 1, 850)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-5">850</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Room 6 -->
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1544124499-58912cbddaad?q=80&w=800');"></div>
+                <div class="room-detail">
+                    <h3>Honeymoon Nest</h3>
+                    <p>Romantic Decor • Jacuzzi</p>
+                    <div class="booking-engine">
+                        <div class="price-block">
+                            <span class="price">$<span id="price-6">400</span>/Night</span>
+                            <span class="counter-label">Rooms</span>
+                        </div>
+                        <div class="counter">
+                            <button onclick="updateTotal(6, -1, 400)">-</button>
+                            <span id="rooms-6">1</span>
+                            <button onclick="updateTotal(6, 1, 400)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-box">Total: $<span id="total-6">400</span></div>
+                    <button class="book-btn" onclick="goToBooking()">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GRAND HORIZON</h3>
+                <p>The ultimate destination for luxury and comfort. Book your stay today and experience the difference.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#features">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📍 Assiut, Egypt</p>
+                <p>📞 +20 123 456 789</p>
+                <p>📧 info@grandhorizon.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Developed by Ibrahim. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script>
+        function goToBooking() {
+            window.location.href = 'booking.html';
+        }
+    </script>
+</body>
+</html>

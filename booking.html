@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay | GRAND HORIZON</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">GRAND HORIZON</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#rooms">Rooms</a></li>
+            <li><a href="index.html#features">Services</a></li>
+            <li><a href="index.html" class="nav-btn">Back</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero booking-hero">
+        <div class="hero-content">
+            <h1>احجز إقامتك الآن</h1>
+            <p>اختر الغرفة المناسبة لك واستمتع بخدمة فندقية فاخرة.</p>
+            <a href="#reservation" class="main-btn">إبدأ الحجز</a>
+        </div>
+    </header>
+
+    <section id="reservation" class="booking-page">
+        <div class="booking-summary">
+            <h2>Ready to Reserve</h2>
+            <p>حجزك ينتظرك مع أفضل الخدمات والإطلالات الرائعة. قم بتعبئة البيانات وسنرسل لك تأكيد الحجز فوراً.</p>
+            <div class="summary-card">
+                <h3>أسباب الحجز معنا</h3>
+                <ul>
+                    <li>خدمة 24/7</li>
+                    <li>تأكيد فوري</li>
+                    <li>أسعار مميزة مع باقات خاصة</li>
+                </ul>
+            </div>
+        </div>
+        <form class="booking-form" action="#" method="post">
+            <h2>استمارة الحجز</h2>
+            <label for="name">الاسم الكامل</label>
+            <input id="name" type="text" placeholder="اكتب اسمك" required>
+
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" type="email" placeholder="example@mail.com" required>
+
+            <label for="room-type">نوع الغرفة</label>
+            <select id="room-type">
+                <option>Standard Paradise</option>
+                <option>Ocean Deluxe</option>
+                <option>Executive Suite</option>
+                <option>Family Villa</option>
+                <option>The Royal Suite</option>
+                <option>Honeymoon Nest</option>
+            </select>
+
+            <label for="date">تاريخ الوصول</label>
+            <input id="date" type="date" required>
+
+            <label for="nights">عدد الليالي</label>
+            <input id="nights" type="number" min="1" value="1" required>
+
+            <label for="guests">عدد الضيوف</label>
+            <input id="guests" type="number" min="1" value="2" required>
+
+            <button type="submit" class="main-btn">تأكيد الحجز</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GRAND HORIZON</h3>
+                <p>The ultimate destination for luxury and comfort. Book your stay today and experience the difference.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#rooms">Rooms</a></li>
+                    <li><a href="index.html#features">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📍 Assiut, Egypt</p>
+                <p>📞 +20 123 456 789</p>
+                <p>📧 info@grandhorizon.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Developed by Ibrahim. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
